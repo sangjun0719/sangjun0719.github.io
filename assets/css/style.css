@@ -80,7 +80,7 @@ p { margin: 0 0 12px; }
 .intro-info { flex: 1 1 auto; min-width: 0; }
 .contact li { display: flex; gap: 8px; margin-bottom: 4px; }
 .contact .label { flex: 0 0 64px; min-width: 0; }
-.contact a { overflow-wrap: anywhere; }
+.contact a { overflow-wrap: break-word; }
 
 /* Lists */
 ul.clean { list-style: none; padding: 0; margin: 0; }
@@ -95,8 +95,7 @@ ul.clean li { margin-bottom: 6px; }
 .edu-row .when { color: var(--muted); }
 .bullets { padding-left: 20px; margin: 0; }
 .bullets li { margin-bottom: 6px; }
-.skills dt { font-weight: 700; margin-top: 10px; }
-.skills dd { margin: 2px 0 0; }
+.skill-line { margin: 4px 0; overflow-wrap: break-word; }
 .honors li { display: flex; gap: 14px; }
 .honors .yr { color: var(--muted); min-width: 40px; }
 
@@ -136,7 +135,7 @@ footer {
 .cv .head { text-align: center; margin-bottom: 8px; }
 .cv .head .kicker { font-weight: 700; font-size: 1rem; }
 .cv .head h1 { font-family: inherit; font-size: 2.1rem; font-weight: 700; margin: 2px 0 6px; }
-.cv .head div { margin: 0; overflow-wrap: anywhere; }
+.cv .head div { margin: 0; overflow-wrap: break-word; }
 .cv .head a { white-space: nowrap; }
 .cv .cv-actions { justify-content: center; margin: 16px 0 4px; font-family: "Source Sans 3", sans-serif; }
 .cv h2 {
