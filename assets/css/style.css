@@ -159,3 +159,18 @@ footer {
   .cv .head h1 { font-size: 1.8rem; }
   .cv .row { flex-wrap: wrap; gap: 0 12px; }
 }
+
+/* Honors */
+h2 a.h-link, .cv h2 a.h-link { color: inherit; }
+.award { padding: 18px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+.award:first-of-type { padding-top: 4px; }
+.award:last-child { border-bottom: 0; }
+.award-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.award-head h3 { margin: 0; }
+.award-head .when { color: var(--muted); white-space: nowrap; }
+.award .meta { color: var(--muted); margin: 2px 0 8px; }
+.award-body { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; margin-top: 8px; }
+.award .cert { display: block; flex: 0 1 260px; max-width: 100%; }
+.award .cert img { width: 100%; border: 1px solid var(--line); border-radius: 4px; }
+.award-links li { margin-bottom: 6px; }
+.award:target h3 { color: var(--accent); }
