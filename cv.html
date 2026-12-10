@@ -22,17 +22,71 @@
     </nav>
   </div>
 </header>
-<main>
-<section>
-  <h2>Curriculum Vitae</h2>
-  <div class="cv-actions">
-    <a class="btn" href="assets/SangjunYoo_CV.pdf" download>Download CV (PDF)</a>
-    <a class="btn btn-outline" href="assets/SangjunYoo_CV.pdf" target="_blank" rel="noopener">Open in new tab</a>
-  </div>
-  <object class="cv-frame" data="assets/SangjunYoo_CV.pdf" type="application/pdf">
-    <p>Your browser cannot display the PDF inline. <a href="assets/SangjunYoo_CV.pdf">Download the CV</a> instead.</p>
-  </object>
-</section>
+<main class="cv-page">
+<article class="cv">
+<div class="head">
+<div class="kicker">Curriculum Vitae</div>
+<h1>Sangjun Yoo</h1>
+<div>Undergraduate Researcher, Dept. of Electronic Engineering, Kyonggi University, Suwon, Republic of Korea</div>
+<div><a href="https://sites.google.com/view/rv-lab">Robotics and Vision (RV) Lab</a> (Advisor: Prof. Minseong Choi)</div>
+<div>Email: <a href="mailto:caley0660@kyonggi.ac.kr">caley0660@kyonggi.ac.kr</a> | Phone: <a href="tel:+821062770660">+82-10-6277-0660</a></div>
+<div>Website: <a href="https://sangjun0719.github.io">https://sangjun0719.github.io</a> | ORCID: <a href="https://orcid.org/0009-0004-3297-4712">0009-0004-3297-4712</a> | GitHub: <a href="https://github.com/sangjun0719">sangjun0719</a></div>
+</div>
+<div class="cv-actions">
+  <a class="btn" href="assets/SangjunYoo_CV.pdf" download>Download CV (PDF)</a>
+  <a class="btn btn-outline" href="assets/SangjunYoo_CV.pdf" target="_blank" rel="noopener">Open PDF</a>
+</div>
+<h2>Research Interests</h2>
+<div>Robot learning for contact-rich manipulation: imitation learning (ACT), sensorless force estimation and compliant control, world models and generative data augmentation, Gaussian splatting scene representations.</div>
+
+<h2>Education</h2>
+<div class="row"><span class="l">Kyonggi University, Suwon, Korea</span><span class="r">2021 – present</span></div>
+<div class="desc">B.S. in Electronic Engineering (in progress)</div>
+
+<h2>Publications</h2>
+<div class="pub"><span class="t">Vision-Based Control Switching with Sensorless Force Estimation for Robotic Meat Cutting via Imitation Learning.</span><br>
+<b>Sangjun Yoo</b>*, Jungyu Kim*, Minjun Sung, Kyounghoon Lee, Jeonghun Kim, Hyung-Tae Seo, Minseong Choi.<br>
+<span class="v">Sensors</span>, 26(22), 7262, 2026. <a href="https://www.mdpi.com/1424-8220/26/22/7262">[Paper]</a> <span class="muted">(* equal contribution)</span></div>
+<div class="pub"><span class="t">Three-Finger Grasping on Robot-Frame Gaussian Splatting Scenes with a Self-Calibrating Gaussian World Model.</span><br>
+<b>Sangjun Yoo</b> et al. <span class="v">Korea Robotics Society Annual Conference (KRoC) 2027</span>, submitted.</div>
+
+<h2>Research Experience</h2>
+<div class="row"><span class="l">Robotic Pork-Belly Cutting with Sensorless Force Estimation</span><span class="r">2026</span></div>
+<ul>
+<li>ACT policy for free-space approach; SAM2-based visual proximity trigger switches to admittance control.</li>
+<li>Estimated cutting force from joint motor current (R² = 0.96, RMSE 4.4 N) without an F/T sensor at inference.</li>
+<li>Real-robot success 12/15 vs. 4/15 for ACT-only baseline (JAKA Pro 12). Published in <i>Sensors</i>.</li>
+</ul>
+<div class="row"><span class="l">Porcine Organ Extraction – Task Planning &amp; Simulation (industry project, ROBOS Co.)</span><span class="r">Mar – Jun 2026</span></div>
+<ul>
+<li>Designed FSM-based task planning with retry and exception handling for approach, grasp and extraction.</li>
+<li>Implemented UR manipulator control via RTDE and ROS 2; built Isaac Sim verification environment from custom CAD/URDF and phantom 3D scans.</li>
+</ul>
+<div class="row"><span class="l">Generative Visual Augmentation for Door-Opening Imitation Learning</span><span class="r">2026</span></div>
+<ul>
+<li>Augmented Isaac Sim demonstrations of ROBOTIS AI Worker with NVIDIA Cosmos-Transfer (appearance only), with edge-consistency checks.</li>
+<li>Added DART-style perturbed demos and world-model–based data filtering (success-prediction AUROC 0.83).</li>
+</ul>
+<div class="row"><span class="l">Three-Finger Grasping on Gaussian Splatting Scenes</span><span class="r">2026</span></div>
+<ul>
+<li>Robot-frame GS scene from FK-posed wrist RGB-D scans; epsilon-metric grasp ranking verified by randomized MuJoCo lift tests (Doosan A0912 + Tesollo DG-3F).</li>
+</ul>
+<div class="row"><span class="l">Autonomous Corridor Following with DJI Tello (ROS 2)</span><span class="r"></span></div>
+<ul>
+<li>ROS 2 stack for live video, monocular depth estimation, YOLO obstacle detection and command arbitration.</li>
+</ul>
+
+<h2>Honors &amp; Activities</h2>
+<div class="row"><span>Encouragement Award, AI-Powered SW Startup Program (team lead, AI-based surveillance with Jetson Nano + YOLO)</span><span class="r">2024</span></div>
+<div class="row"><span>Team Lead, Drone Project, E2I Major Club, Dept. of Electronic Engineering</span><span class="r">2024</span></div>
+<div class="row"><span>Excellence Award, Semiconductor Process Idea Competition</span><span class="r">2023</span></div>
+<div class="row"><span>Participant, LG Aimers AI Program</span><span class="r">2023</span></div>
+
+<h2>Skills</h2>
+<div><b>Robotics:</b> ROS 2, Isaac Sim, MuJoCo, MoveIt, UR RTDE; UR, JAKA, Doosan A0912, ROBOTIS AI Worker, DJI Tello</div>
+<div><b>Learning &amp; Vision:</b> PyTorch, ACT, SAM2, YOLO, OpenCV, Gaussian Splatting, NVIDIA Cosmos</div>
+<div><b>Tools:</b> Python, C, Docker, Git, Linux, MATLAB, LaTeX</div>
+</article>
 </main>
 <footer>© 2026 Sangjun Yoo · Last updated Dec 2026</footer>
 </body>

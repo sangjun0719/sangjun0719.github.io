@@ -127,3 +127,34 @@ footer {
   .intro-head { flex-direction: column; gap: 20px; }
   .profile img { width: 180px; }
 }
+
+/* CV page: classic LaTeX-style */
+.cv-page .cv {
+  font-family: "Latin Modern Roman", "CMU Serif", "Times New Roman", Times, serif;
+  font-size: 17px; line-height: 1.45; color: #000;
+}
+.cv .head { text-align: center; margin-bottom: 8px; }
+.cv .head .kicker { font-weight: 700; font-size: 1rem; }
+.cv .head h1 { font-family: inherit; font-size: 2.1rem; font-weight: 700; margin: 2px 0 6px; }
+.cv .head div { margin: 0; overflow-wrap: anywhere; }
+.cv .cv-actions { justify-content: center; margin: 16px 0 4px; font-family: "Source Sans 3", sans-serif; }
+.cv h2 {
+  font-family: inherit; font-size: 1.2rem; font-weight: 700; font-variant: small-caps;
+  text-transform: none; letter-spacing: 0.02em; color: #000;
+  border-bottom: 1px solid #000; padding-bottom: 2px; margin: 26px 0 8px;
+}
+.cv .row { display: flex; justify-content: space-between; gap: 12px; }
+.cv .row .l { font-weight: 700; }
+.cv .row .r { font-style: italic; white-space: nowrap; }
+.cv .desc { margin: 0 0 6px; }
+.cv ul { margin: 2px 0 10px; padding-left: 20px; }
+.cv .pub { margin: 0 0 10px; }
+.cv .pub .t { font-weight: 700; }
+.cv .pub .v { font-style: italic; }
+.cv .muted { color: #444; }
+
+@media (max-width: 600px) {
+  .cv-page .cv { font-size: 16px; }
+  .cv .head h1 { font-size: 1.8rem; }
+  .cv .row { flex-wrap: wrap; gap: 0 12px; }
+}
