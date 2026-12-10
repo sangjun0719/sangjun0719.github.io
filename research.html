@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Sangjun Yoo</title>
+<meta name="description" content="Sangjun Yoo — undergraduate researcher in robot learning for contact-rich manipulation, Robotics and Vision Lab, Kyonggi University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-title" href="index.html">Sangjun Yoo</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section>
+  <h2>Research</h2>
+  <p>I study robot learning for contact-rich manipulation: tasks where the robot has to touch, push, or cut things, and where vision alone is not enough. My starting point is imitation learning with Action Chunking with Transformers (ACT), which lets a robot learn a task from a modest number of demonstrations.</p>
+  <p>Learned policies work well in free space but struggle once contact begins. I work on estimating contact force without a dedicated force sensor, using the robot's own joint motor currents, and on switching from a learned policy to compliant control when contact is near. The goal is manipulation that stays safe and steady when the robot presses on real objects.</p>
+  <p>Collecting demonstrations is slow, so I also look at ways to get more out of fewer of them: world models and generative data augmentation that vary how a scene looks, and filters that keep only useful data. Alongside this, I use Gaussian splatting to build scene representations aligned with the robot's frame, so that grasps can be planned and checked in simulation before running on hardware.</p>
+  <p class="note">See <a href="projects.html">Projects</a> for concrete examples and <a href="index.html#publications">Publications</a> for papers.</p>
+</section>
+</main>
+<footer>© 2026 Sangjun Yoo · Last updated Dec 2026</footer>
+</body>
+</html>
